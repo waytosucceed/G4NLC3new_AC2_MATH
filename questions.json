@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Estimate the sum: 468 + 325",
+    "options": ["600", "700", "800", "900"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Estimate: 789 + 465",
+    "options": ["1100", "1200", "1300", "1400"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Estimate: 872 − 249",
+    "options": ["500", "600", "620", "650"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Estimate: 1467 − 832",
+    "options": ["600", "630", "640", "650"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Estimate: 3900 − 1898",
+    "options": ["1900", "2000", "2100", "2200"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "One jar contains 575 marbles and another contains 432 marbles. Estimate the total number of marbles.<br><img width='40%' src='./question/5.png'/>",
+    "options": ["900", "950", "1000", "1100"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "One school has 289 students and another school has 407 students. Estimate the total number of students.<br><img width='45%' src='./question/6.png'/>",
+    "options": ["600", "650", "700", "750"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8",
+    "question": "One child carries a box with 189 apples and another child carries a box with 256 apples. Estimate the total number of apples.<br><img width='40%' src='./question/7.png'/>",
+    "options": ["400", "420", "440", "450"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9",
+    "question": "One water tank holds 1234 L and another holds 567 L. Estimate the total.<br><img width='40%' src='./question/8.png'/>",
+    "options": ["1500", "1600", "1700", "1800"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q10",
+    "question": "One book rack has 563 books and another has 287 books. Estimate the total number of books.<br><img width='40%' src='./question/9.png'/>",
+    "options": ["800", "850", "900", "950"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11",
+    "question": "One jug has 729 ml of juice and another has 1582 ml. Estimate the total.<br><img width='40%' src='./question/10.png'/>",
+    "options": ["2200", "2300", "2400", "2500"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "A baker had 3900 g of flour. She used 1898 g. Estimate how much flour is left.<br><img width='40%' src='./question/11.png'/>",
+    "options": ["1900", "2000", "2100", "2200"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "A box has 658 pencils. 349 pencils are broken. Estimate how many pencils are left.<br><img width='40%' src='./question/12.png'/>",
+    "options": ["300", "310", "320", "330"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "A farmer picked 5099 apples. He sold 2745 apples. Estimate how many apples remain.<br><img width='40%' src='./question/13.png'/>",
+    "options": ["2300", "2400", "2500", "2600"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "A rectangle has one side measuring 123 m and the other side measuring 89 m. Estimate the sum of one length and one width.<br><img width='40%' src='./question/14.png'/>",
+    "options": ["200", "220", "240", "250"],
+    "correct": 0
+  }
+]
